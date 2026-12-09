@@ -1,0 +1,68 @@
+{
+  "companies_scored": 111,
+  "status_counts": {
+    "Ahead of path": 55,
+    "Behind path": 39,
+    "Emissions up": 17
+  },
+  "status_counts_2y_avg": {
+    "Behind path": 47,
+    "Ahead of path": 47,
+    "Emissions up": 17
+  },
+  "emissions_weighted_share": {
+    "Ahead of path": 0.8773885081740679,
+    "Behind path": 0.05500114760926878,
+    "Emissions up": 0.06761034421666322
+  },
+  "median_gap_pp": -0.7585583473597113,
+  "flagged_for_review": [
+    {
+      "company": "Ignitis Group",
+      "status": "Emissions up",
+      "review_flag": "Lietuvos elektrin\u0117"
+    },
+    {
+      "company": "Kellanova",
+      "status": "Emissions up",
+      "review_flag": "UMA INVESTMENTS Sp. z o.o."
+    },
+    {
+      "company": "Barilla G.R. Fratelli SpA",
+      "status": "Emissions up",
+      "review_flag": "Comprensorio di Pedrignano"
+    },
+    {
+      "company": "SSAB",
+      "status": "Emissions up",
+      "review_flag": "SSAB Lule\u00e5"
+    },
+    {
+      "company": "UPM-Kymmene Corporation",
+      "status": "Ahead of path",
+      "review_flag": "Kymin tehtaat"
+    },
+    {
+      "company": "E.ON SE",
+      "status": "Ahead of path",
+      "review_flag": "H\u00f6gbytorp CHP"
+    }
+  ],
+  "headline_from": {
+    "text": 101,
+    "largest cut": 10
+  },
+  "latest_emissions_mt": 54.111266,
+  "top50_coverage": {
+    "No SBTi entry": 34,
+    "Intensity target only (not testable against total emissions)": 9,
+    "Absolute scope 1 target (testable)": 5,
+    "Commitment only, no validated target": 2
+  },
+  "top50_emissions_mt_by_status": {
+    "Absolute scope 1 target (testable)": 42.8,
+    "Commitment only, no validated target": 7.7,
+    "Intensity target only (not testable against total emissions)": 71.8,
+    "No SBTi entry": 221.4
+  }
+}
